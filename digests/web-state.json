@@ -1,6 +1,6 @@
 {
   "anthropic": {
-    "lastChecked": "2026-11-28T06:33:06.511Z",
+    "lastChecked": "2026-11-29T05:53:37.309Z",
     "seenUrls": {
       "https://www.anthropic.com/research/coding-agents-social-sciences": "2026-11-18T17:12:33.279Z",
       "https://www.anthropic.com/engineering/claude-code-auto-mode": "2026-05-27T11:44:48.000Z",
@@ -563,7 +563,7 @@
     }
   },
   "openai": {
-    "lastChecked": "2026-11-28T06:33:07.758Z",
+    "lastChecked": "2026-11-29T05:53:38.822Z",
     "seenUrls": {
       "https://openai.com/index/gpt-4-research/": "2026-11-23T23:51:08.017Z",
       "https://openai.com/research/index/release/": "2026-11-24T05:42:42.309Z",
@@ -1528,7 +1528,7 @@
       "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast/": "2026-11-25T01:34:06.453Z",
       "https://openai.com/business/learn/deploying-daybreak-red/": "2026-11-21T20:57:49.058Z",
       "https://openai.com/index/introducing-medchembench/": "2026-11-27T06:29:48.290Z",
-      "https://openai.com/index/perplexity-and-intelligence/": "2026-11-27T12:21:12.141Z",
+      "https://openai.com/index/perplexity-and-intelligence/": "2026-11-28T13:22:36.655Z",
       "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/": "2026-11-27T23:49:02.485Z"
     }
   }
