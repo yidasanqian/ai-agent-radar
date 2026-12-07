@@ -1,12 +1,13 @@
 {
-  "generated": "2026-12-07T06:52:57.860Z",
+  "generated": "2026-12-07T09:42:23.343Z",
   "dates": [
     {
       "date": "2026-12-07",
       "reports": [
         "ai-cli",
         "ai-agents",
-        "ai-trending"
+        "ai-trending",
+        "ai-weekly"
       ]
     },
     {
