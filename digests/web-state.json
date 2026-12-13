@@ -1,6 +1,6 @@
 {
   "anthropic": {
-    "lastChecked": "2026-12-12T13:51:43.212Z",
+    "lastChecked": "2026-12-13T11:55:14.537Z",
     "seenUrls": {
       "https://www.anthropic.com/research/coding-agents-social-sciences": "2026-11-18T17:12:33.279Z",
       "https://www.anthropic.com/engineering/claude-code-auto-mode": "2026-05-27T11:44:48.000Z",
@@ -580,7 +580,7 @@
     }
   },
   "openai": {
-    "lastChecked": "2026-12-12T13:51:44.127Z",
+    "lastChecked": "2026-12-13T11:55:15.740Z",
     "seenUrls": {
       "https://openai.com/index/gpt-4-research/": "2026-12-10T01:05:35.725Z",
       "https://openai.com/research/index/release/": "2026-12-09T23:37:07.471Z",
@@ -763,7 +763,7 @@
       "https://openai.com/index/people-first-ai-fund/": "2026-11-10T09:52:35.694Z",
       "https://openai.com/index/openai-elon-musk/": "2026-11-09T21:40:18.581Z",
       "https://openai.com/news/engineering/": "2026-12-11T19:05:27.811Z",
-      "https://openai.com/news/company-announcements/": "2026-12-12T11:51:26.739Z",
+      "https://openai.com/news/company-announcements/": "2026-12-13T07:45:03.704Z",
       "https://openai.com/index/chatgpt-for-veterans/": "2026-11-02T21:23:28.129Z",
       "https://openai.com/news/safety-alignment/": "2026-12-10T20:37:43.811Z",
       "https://openai.com/news/product-releases/": "2026-12-11T19:05:28.290Z",
@@ -1222,7 +1222,7 @@
       "https://openai.com/index/gpt-4/": "2026-12-11T19:33:27.461Z",
       "https://openai.com/index/introducing-workspace-agents-in-chatgpt/": "2026-12-03T15:47:32.222Z",
       "https://openai.com/index/chatgpt-study-mode/": "2026-11-03T14:19:31.251Z",
-      "https://openai.com/index/introducing-gpt-5-2/": "2026-12-02T04:07:44.714Z",
+      "https://openai.com/index/introducing-gpt-5-2/": "2026-12-13T09:42:42.670Z",
       "https://openai.com/index/introducing-gpt-5-4/": "2026-11-17T23:03:06.149Z",
       "https://openai.com/index/introducing-trusted-contact-in-chatgpt/": "2026-12-02T20:13:18.117Z",
       "https://openai.com/global-affairs/openais-eu-economic-blueprint/": "2026-11-10T09:52:44.741Z",
@@ -1463,7 +1463,7 @@
       "https://openai.com/index/eu-text-provenance/": "2026-12-11T19:06:48.442Z",
       "https://openai.com/index/new-chatgpt-ads-format-and-measurement/": "2026-12-03T18:25:50.268Z",
       "https://openai.com/index/advancing-computer-use-with-ironclad/": "2026-12-11T19:05:17.423Z",
-      "https://openai.com/index/sharing-ai-progress-in-mathematics/": "2026-12-12T06:08:55.518Z",
+      "https://openai.com/index/sharing-ai-progress-in-mathematics/": "2026-12-13T08:22:48.596Z",
       "https://openai.com/index/atlassian-partnership/": "2026-11-10T09:52:34.075Z",
       "https://openai.com/index/the-five-ai-value-models-driving-business-reinvention/": "2026-11-04T20:11:43.247Z",
       "https://openai.com/index/managing-ai-investments-in-agentic-era/": "2026-11-18T13:50:45.850Z",
@@ -1548,7 +1548,7 @@
       "https://openai.com/index/perplexity-and-intelligence/": "2026-12-11T19:06:45.284Z",
       "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/": "2026-12-11T19:05:14.958Z",
       "https://openai.com/index/people-must-remain-in-control-of-the-future/": "2026-12-11T19:05:25.500Z",
-      "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/": "2026-12-12T04:51:31.691Z",
+      "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/": "2026-12-13T07:36:13.622Z",
       "https://openai.com/index/expanding-our-salesforce-partnership/": "2026-12-10T20:35:52.347Z",
       "https://openai.com/index/openai-aws-reinvent-2026/": "2026-12-11T19:05:32.507Z",
       "https://openai.com/index/how-we-measure-alignment/": "2026-12-09T21:32:44.335Z",
@@ -1558,7 +1558,7 @@
       "https://openai.com/index/millennium-expands-openai-access/": "2026-12-11T19:05:13.604Z",
       "https://openai.com/index/violence-interventions-in-chatgpt/": "2026-12-12T02:32:27.520Z",
       "https://openai.com/index/how-much-water-and-electricity-does-ai-use/": "2026-12-11T19:05:27.063Z",
-      "https://openai.com/index/reconstructing-molecular-structures-with-ai/": "2026-12-11T19:05:11.271Z",
+      "https://openai.com/index/reconstructing-molecular-structures-with-ai/": "2026-12-13T05:31:10.000Z",
       "https://openai.com/index/introducing-gpt-6-3-astra/": "seen"
     }
   }
